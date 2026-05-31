@@ -70,9 +70,9 @@ def main():
     # ── team table ──
     tbl = doc.tables[0]
     tbl.cell(0, 0).text = 'Team Name'
-    tbl.cell(1, 0).text = 'Student Name'
-    tbl.cell(1, 1).text = 'Student ID'
-    tbl.cell(1, 2).text = 'Student Email'
+    tbl.cell(1, 0).text = 'Kavosh Hosseini'
+    tbl.cell(1, 1).text = '924034149'
+    tbl.cell(1, 2).text = 'skhosseini@ucdavis.edu'
     # clear unused student rows
     for row_idx in range(2, 6):
         for col_idx in range(3):
@@ -187,7 +187,9 @@ def main():
     if p:
         body = doc.paragraphs[sections['3.4 Source Code'] + 1]
         set_para_text(body,
-            'All code is located in the stage5/ workspace folder:\n'
+            'All code is available on GitHub:\n'
+            'https://github.com/kavosh-404/ECS170-Stage5-GCN\n\n'
+            'Key files in the repository:\n'
             '  • GCN_node_classification.py  — GCN model (GraphConvLayer + GCN)\n'
             '  • train_GCN.py                — training / evaluation driver\n'
             '  • Dataset_Loader_Node_Classification.py — data loader (provided)\n'
