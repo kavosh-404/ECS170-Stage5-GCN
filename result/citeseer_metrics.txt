@@ -1,0 +1,26 @@
+Dataset: citeseer
+Nodes: 3312, Edges: 4715, Features: 3703, Classes: 6
+Train/Val/Test split: 2000/200/1000
+Hidden dim: 256, Dropout: 0.6, LR: 0.005, Weight decay: 0.001, Epochs: 600
+
+Final Train Loss:  0.1679
+Final Val   Loss:  0.9426
+Best Val    Acc:   0.8000
+Test Loss:         1.1261
+Test Accuracy:     0.6480
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.58      0.53      0.55       160
+           1       0.72      0.67      0.70       173
+           2       0.56      0.74      0.64       186
+           3       0.58      0.65      0.61       124
+           4       0.45      0.22      0.30        99
+           5       0.79      0.81      0.80       258
+
+    accuracy                           0.65      1000
+   macro avg       0.61      0.60      0.60      1000
+weighted avg       0.64      0.65      0.64      1000
+
+Training time: 4.9s

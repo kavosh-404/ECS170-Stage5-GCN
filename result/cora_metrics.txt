@@ -1,0 +1,27 @@
+Dataset: cora
+Nodes: 2708, Edges: 5429, Features: 1433, Classes: 7
+Train/Val/Test split: 1000/200/1000
+Hidden dim: 128, Dropout: 0.5, LR: 0.005, Weight decay: 0.0005, Epochs: 600
+
+Final Train Loss:  0.0585
+Final Val   Loss:  0.3652
+Best Val    Acc:   0.9150
+Test Loss:         0.4588
+Test Accuracy:     0.8560
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.82      0.77      0.79        65
+           1       0.69      0.83      0.76       130
+           2       0.95      0.95      0.95       188
+           3       0.86      0.88      0.87       278
+           4       0.85      0.74      0.79        72
+           5       0.95      0.85      0.89       110
+           6       0.85      0.82      0.83       157
+
+    accuracy                           0.86      1000
+   macro avg       0.85      0.83      0.84      1000
+weighted avg       0.86      0.86      0.86      1000
+
+Training time: 1.4s
